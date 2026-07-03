@@ -1,0 +1,22 @@
+
+
+
+machine 1                           machine2
+    |                                   |
+    |                                   |
+    | ----------------------------->    | MACHINE 1 TELL I WANT  TO CONNECT
+    |            SYN                    |
+    |                                   |
+    |                                   |
+    |  <---------------------------     | MACHINE 2 GOT AND SEND HE RECEIVED THE REQUEST AND ALSO SEND HE ALSO WANNA CONNECT
+    |           ACK + SYN               |
+    |                                   |
+    |                                   |
+    |                                   |
+    |  ----------------------------->   | MACHINE 1 SEND THAT HE ALSO RECEIVED THE SYN PACKET OF MACHINE 2'S
+    |             ACK                   |
+    |                                   |
+    |                                   |
+    |      CONNECTION ESTABLISHED       |
+    |               OR                  |
+    |            PORT OPEN              |

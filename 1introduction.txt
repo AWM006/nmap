@@ -1,0 +1,5 @@
+nmap is a open source tool
+
+it helps to scan network , open ports , os detection etc
+
+

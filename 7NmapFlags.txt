@@ -1,0 +1,53 @@
+>>>nmap 192.168.0.0/24 
+
+scan all default ports and host up or not
+
+
+
+
+>>>nmap scanme.nmap.org
+
+scan a domain
+
+
+
+>>>nmap -p 22 scanme.nmap.org
+
+scan is 22 port open or not instend of all ports
+
+
+
+
+
+
+-sn 
+to discover only host is up or not
+
+>>>nmap -sn 192.168.0.1/24  
+>>>nmap -sn scanme.nmap.org
+
+
+
+
+-Pn
+skip host up or not checking assume that host is up and scan the ports
+its saves time
+
+>>>nmap -Pn scanme.nmap.org
+
+
+
+
+-O
+for add os detection
+
+>>>nmap -O scanme.nmap.org
+
+
+
+
+
+-sU
+to scan udp ports (note its very slow)
+
+>>>nmap -sU scanme.nmap.org

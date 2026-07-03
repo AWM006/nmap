@@ -1,0 +1,114 @@
+---------------------------------------------tcp  connect scan-----------------------------------------------
+
+how nmap scan a port is open  or not
+
+NAMP                           VICTIM MACHINE
+    |                                   |
+    |                                   |
+    | ----------------------------->    | NAMP TELL I WANT  TO CONNECT ON PORT 22
+    |            SYN                    |
+    |                                   |
+    |                                   |
+    |  <---------------------------     | VICTIM MACHINE SAID PORT 22 OPEN YOU CAN CONNECT
+    |           ACK + SYN               |
+    |                                   |
+    |                                   |
+    |                                   |
+    |  ----------------------------->   | NAMP CONNECT
+    |             ACK                   |
+    |                                   |
+    |   --------------------------->    | NAMP NOW KNOW PORT IS OPEN IMMEDIATELY TERMINATE CONNECTION
+    |              RST                  |
+    |                                   |
+                 PORT OPEN               
+
+
+
+
+
+
+how nmap know port is closed
+
+
+NAMP                           VICTIM MACHINE
+    |                                   |
+    |                                   |
+    | ----------------------------->    | NAMP TELL I WANT  TO CONNECT ON PORT 22
+    |            SYN                    |
+    |                                   |
+    |                                   |
+    |  <---------------------------     | VICTIM MACHINE TERMINATE REQUEST
+    |           ACK + RST               |
+    |                                   |
+             PORT CLOSED
+
+
+
+
+
+
+
+
+best for scan deeply 
+for use tcp connect scan use flag  -sT
+
+
+
+
+
+--------------------------tcp SYN SCAN----------------------------------------------
+
+how nmap scan a port is open  or not
+
+NAMP                           VICTIM MACHINE
+    |                                   |
+    |                                   |
+    | ----------------------------->    | NAMP TELL I WANT  TO CONNECT ON PORT 22
+    |            SYN                    |
+    |                                   |
+    |                                   |
+    |  <---------------------------     | VICTIM MACHINE SAID PORT 22 OPEN YOU CAN CONNECT
+    |           ACK + SYN               |
+    |                                   |
+    |                                   |
+    |   --------------------------->    | NAMP NOW KNOW PORT IS OPEN IMMEDIATELY TERMINATE CONNECTION
+    |              RST                  |
+    |                                   |
+                 PORT OPEN               
+
+
+
+
+
+
+how nmap know port is closed
+
+
+NAMP                           VICTIM MACHINE
+    |                                   |
+    |                                   |
+    | ----------------------------->    | NAMP TELL I WANT  TO CONNECT ON PORT 22
+    |            SYN                    |
+    |                                   |
+    |                                   |
+    |  <---------------------------     | VICTIM MACHINE TERMINATE REQUEST
+    |           ACK + RST               |
+    |                                   |
+             PORT CLOSED
+
+
+
+
+best for scan faster
+
+for use TCP SYN use -sS
+
+
+
+
+
+
+
+
+
+             

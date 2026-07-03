@@ -1,0 +1,29 @@
+nmap --mtu 8 scanme.nmap.org
+
+there --mtu fregment or break packets into small 8 byte packets and send to server 
+that firewall sometime allow those packet cause they are in fregment
+
+
+
+
+
+nmap -D RND:16 192.168.0.1
+
+there -D RND:16 helps to send data packet to system via a random ip instend our own ip
+it change the source ip if your ip is bannded then it helps
+only works good in LAN scanning
+
+
+
+
+
+
+nmap -sI 192.168.0.100 -e eth3 192.168.0.1
+
+there nmap attack to 192.168.0.1 via a host 192.168.0.100 which is live in network and you has control
+and eth3 is the network interface of your machine 
+can be found via    nmap --iflist
+its not easy 
+
+
+

@@ -1,0 +1,6 @@
+
+single port             -p 80               scan only 1 port
+multiple port           -p 80,443,3306      scan multiple ports
+range port              -p 1-800            scan between a range 1 to 800
+all port                -p-                 scan all port
+top ports               --top-ports 100     scan top 100 well known ports only

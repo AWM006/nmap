@@ -1,0 +1,22 @@
+nmap scanme.nmap.org
+
+for default scan with basic information
+
+
+
+
+nmap -A scanme.nmap.org
+
+-A means aggresive this give os detection version of the service run in server
+note:- its very heavy scan and system easily can detect and can be suspend you so do by own
+
+
+
+
+
+
+
+nmap -sV scanme.nmap.org
+
+-sV it only gives the version of the service in system 
+-A gives unnecessary outpur also which is not required thats why -sV exist

@@ -1,0 +1,7 @@
+
+single IP           192.168.0.1             for only one host 
+multiple range      192.168.0.1-254         for 1 to 254 host
+CIDR                192.168.0.1/24          256 HOST
+HOSTNAME            scanme.nmap.org         scan a domain name
+FILE                -iL targets.txt         to provide hosts via files
+exclude             --exclude 192.168.0.1   to skip a host from scan list
